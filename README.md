@@ -1,14 +1,47 @@
-🐍 100 Days of Python
+# 🐍 100 Days of Python
 
-Welcome to my 100 Days of Python learning journey!
+Welcome to my **100 Days of Python** learning journey!
 
 I am learning Python from beginner to advanced level through daily practice, coding exercises, problem-solving, and projects.
 
-🎯 Goals
+## 🎯 Goals
 
-Learn Python fundamentals.
-Understand important Python concepts.
-Practice coding every day.
-Solve programming problems.
-Build real-world Python projects.
-Explore Data Science and Machine Learning.
+- Learn Python fundamentals.
+- Understand all important Python concepts.
+- Practice coding every day.
+- Solve programming problems.
+- Build real-world Python projects.
+- Explore Data Science and Machine Learning.
+
+## 📂 Repository Structure
+
+```text
+100_Days_of_Python/
+│
+├── Day-01-Python-Basics/
+├── Day-02-Variables/
+├── Day-03-Data-Types/
+├── Day-04-Operators/
+├── Day-05-Conditional-Statements/
+├── Day-06-Loops/
+├── ...
+└── README.md
+```
+
+## 🛠️ Tools & Technologies
+
+- Python 3.14.10
+- Visual Studio Code
+- GitHub
+
+## 📈 Progress
+
+**Status:** In Progress 🚀
+
+I will regularly update this repository with my daily Python programs, coding exercises, and projects.
+
+## 👩‍💻 Learning Commitment
+
+Consistency is the key to learning programming. I am committed to improving my Python skills one day at a time.
+
+**Thank you for visiting my repository!**
