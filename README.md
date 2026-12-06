@@ -19,6 +19,10 @@ I am learning Python from beginner to advanced level through daily practice, cod
 100_Days_of_Python/
 │
 ├── Day-01-Python-Basics/
+    |──hello_world.py
+    |──print_name.py
+    |──print_multiple_lines.py
+    |──add_two_numbers.py
 ├── Day-02-Variables/
 ├── Day-03-Data-Types/
 ├── Day-04-Operators/
