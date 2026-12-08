@@ -1,3 +1,3 @@
 a = 10
 print(a)
-print(type(a))git status
+print(type(a))
