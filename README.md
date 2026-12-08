@@ -26,7 +26,13 @@ I am learning Python from beginner to advanced level through daily practice, cod
     |──difference_two_numbers.py
     |──multiply_two_numbers.py
 ├── Day_02_Variables/
+    ├── declare_variable_and_print.py
+    ├── store_name_and_print.py
+    ├── store_age_and_print.py
 ├── Day-03-Data-Types/
+    ├── store_integer_and_print_datatype.py
+    ├── store_float_and_print_datatype.py
+    └── store_string_and_print_datatype.py
 ├── Day-04-Operators/
 ├── Day-05-Conditional-Statements/
 ├── Day-06-Loops/
