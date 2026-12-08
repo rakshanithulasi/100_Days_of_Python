@@ -29,6 +29,7 @@ I am learning Python from beginner to advanced level through daily practice, cod
     ├── declare_variable_and_print.py
     ├── store_name_and_print.py
     ├── store_age_and_print.py
+    ├── declare_two_variables_and_print.py
 ├── Day-03-Data-Types/
     ├── store_integer_and_print_datatype.py
     ├── store_float_and_print_datatype.py
