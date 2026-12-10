@@ -19,12 +19,12 @@ I am learning Python from beginner to advanced level through daily practice, cod
 100_Days_of_Python/
 │
 ├── Day_01_Python-Basics/
-    |──hello_world.py
-    |──print_name.py
-    |──print_multiple_lines.py
-    |──add_two_numbers.py
-    |──difference_two_numbers.py
-    |──multiply_two_numbers.py
+    |── hello_world.py
+    |── print_name.py
+    |── print_multiple_lines.py
+    |── add_two_numbers.py
+    |── difference_two_numbers.py
+    |── multiply_two_numbers.py
 ├── Day_02_Variables/
     ├── declare_variable_and_print.py
     ├── store_name_and_print.py
