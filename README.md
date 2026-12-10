@@ -41,7 +41,8 @@ I am learning Python from beginner to advanced level through daily practice, cod
 ├── Day-03-Data-Types/
     ├── store_integer_and_print_datatype.py
     ├── store_float_and_print_datatype.py
-    └── store_string_and_print_datatype.py
+    ├── store_string_and_print_datatype.py
+    ├── store_float_value_and_print_data_type.py
 ├── Day-04-Operators/
 ├── Day-05-Conditional-Statements/
 ├── Day-06-Loops/
