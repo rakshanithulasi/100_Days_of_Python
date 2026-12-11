@@ -1,3 +1,3 @@
-a = 30.56
-print(a)
-print(type(a))
+value = True
+print(value)
+print(type(value))
