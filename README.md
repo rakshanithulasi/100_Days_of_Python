@@ -47,6 +47,7 @@ I am learning Python from beginner to advanced level through daily practice, cod
     ├── store_boolean_value_and_print_data_type.py
     ├── store_complex_number_and_print_data_type.py
     ├── store_list_of_numbers_and_print_data_type.py
+    ├── store_tuple_of_numbers_and_print_data_type.py
 ├── Day-04-Operators/
 ├── Day-05-Conditional-Statements/
 ├── Day-06-Loops/
