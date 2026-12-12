@@ -52,6 +52,7 @@ I am learning Python from beginner to advanced level through daily practice, cod
     ├── store_dictionary_and_print_data_type.py
     ├── Add nested dictionary program
     ├── accessing_dictionary_values.py
+    ├── adding_new_key_value_pair_to_dictionary.py
 ├── Day-04-Operators/
 ├── Day-05-Conditional-Statements/
 ├── Day-06-Loops/
