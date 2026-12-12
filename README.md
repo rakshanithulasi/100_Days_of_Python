@@ -54,6 +54,7 @@ I am learning Python from beginner to advanced level through daily practice, cod
     ├── accessing_dictionary_values.py
     ├── adding_new_key_value_pair_to_dictionary.py
     ├── updating_existing_dictionary_value.py
+    ├── removing_item_from_dictionary.py
 ├── Day-04-Operators/
 ├── Day-05-Conditional-Statements/
 ├── Day-06-Loops/
