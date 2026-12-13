@@ -6,8 +6,8 @@ product_prices = {
     'Keyboard': 2500
 }
 
-max = 0
+max_value = 0
 for i in product_prices.values():
-    if i > max:
-        max = i
-print(max)
+    if i > max_value:
+        max_value = i
+print(max_value)
