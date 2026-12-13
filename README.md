@@ -63,6 +63,7 @@ I am learning Python from beginner to advanced level through daily practice, cod
     ├── getting_all_key_value_pairs_from_dictionary.py
     ├── looping_through_dictionary_keys.py
     ├── looping_through_dictionary_values.py
+    ├── looping_through_dictionary_key_value_pairs.py
 ├── Day-04-Operators/
 ├── Day-05-Conditional-Statements/
 ├── Day-06-Loops/
