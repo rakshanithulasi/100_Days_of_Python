@@ -64,6 +64,7 @@ I am learning Python from beginner to advanced level through daily practice, cod
     ├── looping_through_dictionary_keys.py
     ├── looping_through_dictionary_values.py
     ├── looping_through_dictionary_key_value_pairs.py
+    ├── counting_number_of_keys_in_dictionary_using_loop.py
 ├── Day-04-Operators/
 ├── Day-05-Conditional-Statements/
 ├── Day-06-Loops/
