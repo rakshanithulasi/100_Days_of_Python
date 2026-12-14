@@ -68,7 +68,8 @@ I am learning Python from beginner to advanced level through daily practice, cod
     ├── searching_for_specific_value_in_dictionary.py
     ├── searching_for_specific_key_in_dictionary.py
     ├── counting_dictionary_values_matching_condition.py
-    ├── finding_maximum_value_in_dictionary.py 
+    ├── finding_maximum_value_in_dictionary.py '
+    ├── finding_minimum_value_in_dictionary.py
 ├── Day-04-Operators/
 ├── Day-05-Conditional-Statements/
 ├── Day-06-Loops/
