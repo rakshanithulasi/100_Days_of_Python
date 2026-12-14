@@ -72,6 +72,7 @@ I am learning Python from beginner to advanced level through daily practice, cod
     ├── finding_minimum_value_in_dictionary.py
     ├── finding_key_with_highest_value_in_dictionary.py
     ├── finding_key_with_lowest_value_in_dictionary.py
+    ├── finding_total_of_all_values_in_dictionary.py
 ├── Day-04-Operators/
 ├── Day-05-Conditional-Statements/
 ├── Day-06-Loops/
