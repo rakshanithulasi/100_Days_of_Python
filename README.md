@@ -75,6 +75,7 @@ I am learning Python from beginner to advanced level through daily practice, cod
     ├── finding_total_of_all_values_in_dictionary.py
     ├── finding_average_of_all_values_in_dictionary.py
     ├── finding_sum_of_all_elements_in_list.py
+    ├── finding_largest_element_in_list.py
 ├── Day-04-Operators/
 ├── Day-05-Conditional-Statements/
 ├── Day-06-Loops/
